@@ -1,0 +1,21 @@
+{
+  "name": "Sevair Deco",
+  "colors": {
+    "navy": "#0A2258",
+    "gold": "#D8B060",
+    "cream": "#FAF6EE",
+    "white": "#FFFFFF",
+    "ink": "#0B0F1A",
+    "red": "#E11D2E"
+  },
+  "font": "fonts/Montserrat[wght].ttf",
+  "weights": {
+    "title": 800,
+    "sub": 700,
+    "keyword": 800,
+    "small": 600
+  },
+  "logo": "logo.png",
+  "icon": "icon.png",
+  "cta_default": "Shop now"
+}

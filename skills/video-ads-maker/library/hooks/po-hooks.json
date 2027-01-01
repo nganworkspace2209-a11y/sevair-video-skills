@@ -1,0 +1,414 @@
+{
+  "_doc": "Thư viện hook của PO (người dùng). Dùng cùng hooks.json (hook đã chứng minh từ ad chạy lâu). Viết script CHỈ dùng hook từ 2 nguồn này. Sau mỗi lần làm: thêm hook mới, cập nhật status/kết quả.",
+  "formulas": [
+    {
+      "id": 1,
+      "name": "số đông + 'giờ tôi hiểu vì sao'",
+      "pattern": "Over [số THẬT] of these [loại SP] sold, and now I understand why! (chỉ khi có số thật)"
+    },
+    {
+      "id": 2,
+      "name": "bất ngờ với món bình thường",
+      "pattern": "I never thought a [loại SP] could do this much!"
+    },
+    {
+      "id": 3,
+      "name": "gọi nỗi đau có điều kiện",
+      "pattern": "If your [thứ] always [nỗi đau], you need to see this!"
+    },
+    {
+      "id": 4,
+      "name": "khám phá tốt nhất (nói giảm)",
+      "pattern": "This might be the smartest [loại SP] I've ever found for [dịp]!"
+    },
+    {
+      "id": 5,
+      "name": "so với hàng thường",
+      "pattern": "Why settle for an ordinary [loại SP] when you can have one that [lợi ích lớn]?"
+    },
+    {
+      "id": 6,
+      "name": "tò mò / ảo thuật",
+      "pattern": "Watch [kết quả bất ngờ] happen with one [loại SP]!"
+    }
+  ],
+  "traits": [
+    "giọng người dùng thật I/you, có cảm xúc (!)",
+    "gọi tên loại sản phẩm để đúng người tự dừng",
+    "hook chỉ hứa 'xem đi', chưa kể tính năng",
+    "giữa video có câu mồi thứ 2 trước tính năng chủ lực",
+    "kết bằng khẩu hiệu ngắn cố định + % OFF + Shop now"
+  ],
+  "reference": [
+    {
+      "text": "Over 16,000 of these seat covers have been sold, and now I understand why!",
+      "formula": 1,
+      "product": "tactical truck seat cover",
+      "source": "PO gửi 2026-12-31 (PO thích, chưa có số liệu chứng minh)",
+      "proven": false
+    },
+    {
+      "text": "I never thought a seat cover could do this much!",
+      "formula": 2,
+      "product": "tactical truck seat cover",
+      "source": "PO gửi 2026-12-31 (PO thích, chưa có số liệu chứng minh)",
+      "proven": false
+    },
+    {
+      "text": "If your truck always looks like a mess, you need to see this!",
+      "formula": 3,
+      "product": "tactical truck seat cover",
+      "source": "PO gửi 2026-12-31 (PO thích, chưa có số liệu chứng minh)",
+      "proven": false
+    },
+    {
+      "text": "This might be the smartest upgrade I've ever found for a truck!",
+      "formula": 4,
+      "product": "tactical truck seat cover",
+      "source": "PO gửi 2026-12-31 (PO thích, chưa có số liệu chứng minh)",
+      "proven": false
+    },
+    {
+      "text": "Why settle for an ordinary seat cover when you can have one that does so much more?",
+      "formula": 5,
+      "product": "tactical truck seat cover",
+      "source": "PO gửi 2026-12-31 (PO thích, chưa có số liệu chứng minh)",
+      "proven": false
+    }
+  ],
+  "generated": [
+    {
+      "text": "Over [X] travelers switched to this backpack, and now I get why!",
+      "formula": 1,
+      "product": "backpack-vacuum",
+      "date": "2026-12-31",
+      "status": "đề xuất",
+      "note": "cần số bán/đánh giá thật"
+    },
+    {
+      "text": "Everyone at the airport kept asking about my backpack. Here's why!",
+      "formula": 1,
+      "product": "backpack-vacuum",
+      "date": "2026-12-31",
+      "status": "đề xuất",
+      "note": ""
+    },
+    {
+      "text": "[X] five-star reviews, and honestly? They're right.",
+      "formula": 1,
+      "product": "backpack-vacuum",
+      "date": "2026-12-31",
+      "status": "đề xuất",
+      "note": "cần số bán/đánh giá thật"
+    },
+    {
+      "text": "I never thought a backpack could fit this much!",
+      "formula": 2,
+      "product": "backpack-vacuum",
+      "date": "2026-12-31",
+      "status": "đã lên video",
+      "note": ""
+    },
+    {
+      "text": "I never knew a backpack could shrink my clothes!",
+      "formula": 2,
+      "product": "backpack-vacuum",
+      "date": "2026-12-31",
+      "status": "đề xuất",
+      "note": ""
+    },
+    {
+      "text": "I didn't believe a week of clothes would fit… until I tried this.",
+      "formula": 2,
+      "product": "backpack-vacuum",
+      "date": "2026-12-31",
+      "status": "đề xuất",
+      "note": ""
+    },
+    {
+      "text": "If you always overpack, you need to see this!",
+      "formula": 3,
+      "product": "backpack-vacuum",
+      "date": "2026-12-31",
+      "status": "đã lên video",
+      "note": ""
+    },
+    {
+      "text": "If you hate paying checked-bag fees, watch this!",
+      "formula": 3,
+      "product": "backpack-vacuum",
+      "date": "2026-12-31",
+      "status": "đề xuất",
+      "note": ""
+    },
+    {
+      "text": "If your suitcase never closes, you need this backpack!",
+      "formula": 3,
+      "product": "backpack-vacuum",
+      "date": "2026-12-31",
+      "status": "đề xuất",
+      "note": ""
+    },
+    {
+      "text": "This might be the smartest travel hack I've ever found!",
+      "formula": 4,
+      "product": "backpack-vacuum",
+      "date": "2026-12-31",
+      "status": "đã lên video",
+      "note": ""
+    },
+    {
+      "text": "This might be the best carry-on I've ever owned!",
+      "formula": 4,
+      "product": "backpack-vacuum",
+      "date": "2026-12-31",
+      "status": "đề xuất",
+      "note": ""
+    },
+    {
+      "text": "Honestly, this might be the most genius backpack ever made.",
+      "formula": 4,
+      "product": "backpack-vacuum",
+      "date": "2026-12-31",
+      "status": "đề xuất",
+      "note": ""
+    },
+    {
+      "text": "Why carry a bulky suitcase when one backpack does it all?",
+      "formula": 5,
+      "product": "backpack-vacuum",
+      "date": "2026-12-31",
+      "status": "đã lên video",
+      "note": ""
+    },
+    {
+      "text": "Why settle for a regular backpack when yours could shrink your clothes?",
+      "formula": 5,
+      "product": "backpack-vacuum",
+      "date": "2026-12-31",
+      "status": "đề xuất",
+      "note": ""
+    },
+    {
+      "text": "Still packing a full suitcase for a weekend trip? Why?",
+      "formula": 5,
+      "product": "backpack-vacuum",
+      "date": "2026-12-31",
+      "status": "đề xuất",
+      "note": ""
+    },
+    {
+      "text": "Watch a week of clothes disappear into one backpack!",
+      "formula": 6,
+      "product": "backpack-vacuum",
+      "date": "2026-12-31",
+      "status": "đã lên video",
+      "note": ""
+    },
+    {
+      "text": "One button, and my clothes shrank in half. Watch!",
+      "formula": 6,
+      "product": "backpack-vacuum",
+      "date": "2026-12-31",
+      "status": "đề xuất",
+      "note": ""
+    },
+    {
+      "text": "Frequent flyers, you're gonna want to see this!",
+      "formula": 3,
+      "product": "backpack-vacuum",
+      "date": "2026-12-31",
+      "status": "đề xuất",
+      "note": ""
+    },
+    {
+      "text": "I never thought something this small could save my doors!",
+      "formula": 2,
+      "product": "car-door",
+      "date": "2027-01-01",
+      "status": "đã lên video",
+      "note": ""
+    },
+    {
+      "text": "If you're tired of door dings, you need to see this!",
+      "formula": 3,
+      "product": "car-door",
+      "date": "2027-01-01",
+      "status": "đề xuất",
+      "note": ""
+    },
+    {
+      "text": "If you park in tight spots and don't have one of these…",
+      "formula": 0,
+      "product": "car-door",
+      "date": "2027-01-01",
+      "status": "đề xuất",
+      "note": "CT0 = học từ AVIO Travel 156 ngày"
+    },
+    {
+      "text": "Kids don't care about your car — they just swing that door wide!",
+      "formula": 3,
+      "product": "car-door",
+      "date": "2027-01-01",
+      "status": "PO duyệt, đã lên video",
+      "note": "mở bằng vấn đề của nguồn (vn8c)"
+    },
+    {
+      "text": "You parked perfectly… then their kid got out.",
+      "formula": 3,
+      "product": "car-door",
+      "date": "2027-01-01",
+      "status": "đề xuất",
+      "note": "mở bằng vấn đề của nguồn"
+    },
+    {
+      "text": "Tight parking spot? Watch where their door ends up.",
+      "formula": 3,
+      "product": "car-door",
+      "date": "2027-01-01",
+      "status": "đề xuất",
+      "note": "mở bằng vấn đề của nguồn"
+    },
+    {
+      "text": "Caught on camera: this is how door dings happen.",
+      "formula": 3,
+      "product": "car-door",
+      "date": "2027-01-01",
+      "status": "đề xuất",
+      "note": "mở bằng vấn đề của nguồn"
+    },
+    {
+      "text": "That door ding is cheaper to stop than to fix.",
+      "formula": 3,
+      "product": "car-door",
+      "date": "2027-01-01",
+      "status": "PO duyệt, đã lên video",
+      "note": "mở bằng vấn đề của nguồn"
+    },
+    {
+      "text": "You can't choose who parks next to you.",
+      "formula": 3,
+      "product": "car-door",
+      "date": "2027-01-01",
+      "status": "đề xuất",
+      "note": "mở bằng vấn đề của nguồn"
+    },
+    {
+      "text": "Parking garages are where door dings happen.",
+      "formula": 3,
+      "product": "car-door",
+      "date": "2027-01-01",
+      "status": "đề xuất",
+      "note": "mở bằng vấn đề của nguồn"
+    },
+    {
+      "text": "Your paint is one careless door away from a dent.",
+      "formula": 3,
+      "product": "car-door",
+      "date": "2027-01-01",
+      "status": "đề xuất",
+      "note": "mở bằng vấn đề của nguồn"
+    },
+    {
+      "text": "Protect your car before it happens.",
+      "formula": 3,
+      "product": "car-door",
+      "date": "2027-01-01",
+      "status": "PO duyệt, đã lên video",
+      "note": "mở bằng vấn đề của nguồn"
+    }
+  ],
+  "mid_hooks": [
+    "But my favorite part? …",
+    "Wait till you see …",
+    "Now watch what happens when I press this.",
+    "Here's the secret: …",
+    "Now here's the trick: …"
+  ],
+  "taglines": [
+    {
+      "text": "Protect your seat, upgrade your ride.",
+      "product": "seat cover (PO)"
+    },
+    {
+      "text": "Pack more. Carry less.",
+      "product": "backpack-vacuum"
+    },
+    {
+      "text": "Park anywhere, walk away relaxed.",
+      "product": "car-door (từ trang sản phẩm)"
+    }
+  ],
+  "used": [
+    {
+      "date": "2026-12-31",
+      "product": "backpack-vacuum",
+      "hook": "A week of clothes. One backpack. / This one backpack swallows a whole week of clothes!",
+      "video": "backpack-vacuum-v6-facebook.mp4",
+      "result": "PO duyệt cảnh mở đầu A; chưa có số liệu chạy ads"
+    },
+    {
+      "date": "2026-12-31",
+      "product": "backpack-vacuum",
+      "hook": "I never thought a backpack could fit this much!",
+      "video": "backpack-kb1-facebook.mp4",
+      "result": "đã gửi PO, chờ nhận xét / số liệu ads"
+    },
+    {
+      "date": "2026-12-31",
+      "product": "backpack-vacuum",
+      "hook": "If you always overpack, you need to see this!",
+      "video": "backpack-kb2-facebook.mp4",
+      "result": "đã gửi PO, chờ nhận xét / số liệu ads"
+    },
+    {
+      "date": "2026-12-31",
+      "product": "backpack-vacuum",
+      "hook": "This might be the smartest travel hack I've ever found!",
+      "video": "backpack-kb3-facebook.mp4",
+      "result": "đã gửi PO, chờ nhận xét / số liệu ads"
+    },
+    {
+      "date": "2026-12-31",
+      "product": "backpack-vacuum",
+      "hook": "Why carry a bulky suitcase when one backpack does it all?",
+      "video": "backpack-kb4-facebook.mp4",
+      "result": "đã gửi PO, chờ nhận xét / số liệu ads"
+    },
+    {
+      "date": "2026-12-31",
+      "product": "backpack-vacuum",
+      "hook": "Watch a week of clothes disappear into one backpack!",
+      "video": "backpack-kb5-facebook.mp4",
+      "result": "đã gửi PO, chờ nhận xét / số liệu ads"
+    },
+    {
+      "date": "2027-01-01",
+      "product": "car-door",
+      "hook": "I never thought something this small could save my doors!",
+      "video": "car-door-s2-facebook.mp4",
+      "result": "bản dựng thử, chờ PO nhận xét"
+    },
+    {
+      "date": "2027-01-01",
+      "product": "car-door",
+      "hook": "Kids don't care about your car — they just swing that door wide!",
+      "video": "car-door-p1-facebook.mp4",
+      "result": "PO duyệt script; chờ nhận xét video"
+    },
+    {
+      "date": "2027-01-01",
+      "product": "car-door",
+      "hook": "That door ding is way cheaper to stop than to fix.",
+      "video": "car-door-p5-facebook.mp4",
+      "result": "PO duyệt script; chờ nhận xét video"
+    },
+    {
+      "date": "2027-01-01",
+      "product": "car-door",
+      "hook": "This is the moment your car gets a dent. / PROTECT YOUR CAR BEFORE IT HAPPENS",
+      "video": "car-door-p9-facebook.mp4",
+      "result": "PO duyệt script; chờ nhận xét video"
+    }
+  ]
+}

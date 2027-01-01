@@ -1,0 +1,8 @@
+.venv/
+projects/
+library/music/*.mp3
+library/stock/*.mp4
+library/stock/*.jpg
+__pycache__/
+.DS_Store
+library/sfx/*.mp3
