@@ -17,7 +17,7 @@ Hai skill cho **Claude Code** để viết kịch bản và dựng video quảng
 ## Cài đặt (làm một lần)
 
 ```bash
-git clone <link repo này> ~/sevair-video-skills
+git clone https://github.com/nganworkspace2209-a11y/sevair-video-skills.git ~/sevair-video-skills
 mkdir -p ~/.claude/skills
 ln -s ~/sevair-video-skills/skills/video-ads-maker ~/.claude/skills/video-ads-maker
 ln -s ~/sevair-video-skills/skills/ad-script-writer ~/.claude/skills/ad-script-writer
